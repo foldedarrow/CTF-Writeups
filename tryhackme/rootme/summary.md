@@ -22,7 +22,7 @@ RootMe is a Linux web server with a hidden file upload page. Its filter blocked 
 | Upload filter that only blocks some file endings | Only allow the file types you need, and check the contents too |
 | Uploaded files can be run as code | Store uploads outside the website's folder, or turn off PHP there |
 | Upload page open to anyone | Require a login |
-| SUID set on Python | Remove it, and check SUID files regularly |
+| SUID set on Python | Remove the SUID permission (Python itself can stay), and check regularly for unexpected SUID files |
 
 ## Key takeaways
 

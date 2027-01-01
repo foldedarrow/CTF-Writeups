@@ -165,7 +165,7 @@ cat /root/root.txt
 | Uploaded files can be run as code | Store uploads outside the website's folder, or turn off PHP for the uploads folder | Requests for script files in `/uploads` in the Apache access log |
 | Upload page open to anyone | Require a login for the upload page | Requests to `/panel` from unexpected addresses |
 | Web server able to connect out to any address | Block outgoing connections that the server doesn't need | `www-data` starting a shell, or the web server opening unusual outgoing connections |
-| SUID set on Python | Remove it with `chmod u-s /usr/bin/python2.7`, and check SUID files regularly | Alerts for new or changed SUID files, and for `python` running with root's permissions |
+| SUID set on Python | Remove the SUID permission with `chmod u-s /usr/bin/python2.7` (Python itself can stay), and check regularly for unexpected SUID files | Alerts for new or changed SUID files, and for `python` running with root's permissions |
 
 ## Lessons learned
 
