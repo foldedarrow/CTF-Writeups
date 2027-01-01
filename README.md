@@ -10,6 +10,7 @@ Newest first.
 
 | Date | Challenge | Platform | Difficulty | Topics | Read |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | Blue | TryHackMe | Easy | Windows, SMB, Metasploit | [Summary](tryhackme/blue/summary.md) · [Writeup](tryhackme/blue/writeup.md) |
 | 2027-01-01 | RootMe | TryHackMe | Easy | Web, file upload, Linux | [Summary](tryhackme/rootme/summary.md) · [Writeup](tryhackme/rootme/writeup.md) |
 | 2027-01-01 | Valley | TryHackMe | Easy | Web, Linux, packet analysis | [Summary](tryhackme/valley/summary.md) · [Writeup](tryhackme/valley/writeup.md) |
 
