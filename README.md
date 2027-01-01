@@ -8,7 +8,7 @@ Newest first.
 
 | Date | Challenge | Platform | Difficulty | Topics | Read |
 | --- | --- | --- | --- | --- | --- |
-| | *None published yet* | | | | |
+| 2027-01-01 | Valley | TryHackMe | Easy | Web, Linux, packet analysis | [Summary](tryhackme/valley/summary.md) · [Writeup](tryhackme/valley/writeup.md) |
 
 Each challenge has two documents:
 
