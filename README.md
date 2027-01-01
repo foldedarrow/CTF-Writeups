@@ -2,6 +2,8 @@
 
 Writeups of capture the flag (CTF) rooms, machines and challenges I have solved. Each one covers how I got in, why it worked, and how the weakness could be fixed or detected.
 
+**Use of AI:** I use AI to help turn my rough notes into these writeups. While I'm learning, I also use it as a tutor for explanations and hints. I run the commands and work through each room myself.
+
 ## Writeups
 
 Newest first.
