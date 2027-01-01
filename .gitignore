@@ -1,0 +1,5 @@
+# VPN profiles contain private keys
+*.ovpn
+
+# macOS
+.DS_Store
